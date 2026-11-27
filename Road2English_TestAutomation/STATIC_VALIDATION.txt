@@ -1,0 +1,1 @@
+POM XML parsed successfully. All feature step templates matched exactly one step annotation after representative outline substitution. This is a custom static check, not a Cucumber dry run. Java compilation and browser execution not performed.
